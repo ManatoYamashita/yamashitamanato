@@ -38,7 +38,7 @@
     "marked": "^17.0.1",
     "three": "^0.169.0",
     "vue": "^3.5.46",
-    "vue-i18n": "^11.4.23",
+    "vue-i18n": "^11.5.2",
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
@@ -47,8 +47,8 @@
     "@netlify/functions": "^5.1.2",
     "@types/node": "^24.0.0",
     "@types/three": "^0.169.0",
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
-    "@typescript-eslint/parser": "^8.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "@vitejs/plugin-vue": "^6.0.3",
     "@vue/eslint-config-typescript": "^14.1.6",
     "dotenv": "^17.2.3",
@@ -58,10 +58,10 @@
     "eslint-plugin-vue": "^9.33.0",
     "form-data": "^4.0.6",
     "globals": "^16.5.0",
-    "netlify-cli": "^27.20.1",
+    "netlify-cli": "^27.31.0",
     "prettier": "^3.6.2",
     "rollup-plugin-visualizer": "^5.14.0",
-    "terser": "^5.39.0",
+    "terser": "^5.51.4",
     "tsx": "^4.21.0",
     "typescript": "^5.3.3",
     "vite": "^6.4.6",
@@ -78,6 +78,9 @@
     "unix-dgram": false
   },
   "overrides": {
-    "picomatch@2": "^2.3.2"
+    "picomatch@2": "^2.3.2",
+    "glob@13": "^14.0.9",
+    "minimatch@10": "^11.0.19",
+    "tar": "^8.1.10"
   }
 }

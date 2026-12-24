@@ -1,6 +1,6 @@
 <template>
   <section id="about-infomations">
-    <h2>Infomations</h2>
+    <h2>Information</h2>
     <table class="about-infomations-table">
       <tbody>
         <tr v-for="(item, index) in infomationItems" :key="index" ref="rows" class="table-row">
